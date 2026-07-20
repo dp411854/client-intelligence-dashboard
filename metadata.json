@@ -1,0 +1,6 @@
+{
+  "name": "Client Intelligence Dashboard",
+  "description": "AI-powered dashboard that analyzes health coach and client conversations to extract progress, nutrition, exercise, sleep, stress metrics, risks, and next coaching steps.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

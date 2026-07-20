@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+@variant dark (&:where(.dark, .dark *));
+
+@media print {
+  body {
+    background-color: white !important;
+    color: black !important;
+  }
+  
+  header,
+  #left-panel,
+  #right-panel,
+  .print\:hidden,
+  button,
+  select,
+  input,
+  textarea {
+    display: none !important;
+  }
+
+  main {
+    padding: 0 !important;
+    margin: 0 !important;
+    max-width: 100% !important;
+  }
+
+  .grid {
+    display: block !important;
+  }
+
+  /* Make cards occupy full printable width without overlapping */
+  #client-weekly-summary-card,
+  #barriers-card,
+  #pending-actions-card,
+  #risk-flags-card,
+  #coach-recommendations-card,
+  .bg-white\/85 {
+    width: 100% !important;
+    max-width: 100% !important;
+    margin-bottom: 2rem !important;
+    border: 1px solid #cbd5e1 !important;
+    box-shadow: none !important;
+    break-inside: avoid !important;
+    page-break-inside: avoid !important;
+    background: white !important;
+    padding: 1.5rem !important;
+  }
+}
